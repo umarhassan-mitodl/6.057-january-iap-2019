@@ -2,8 +2,6 @@
 content_type: page
 description: Syllabus for 6.057 Introduction to MATLAB including course description
   and grading scheme.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -30,7 +28,7 @@ At the end of the day, our most important goal is that you gain useful computati
 Grading
 -------
 
-This class is graded [Pass / D / Fail](https://registrar.mit.edu/classes-grades-evaluations/grades/grading-policies/junior-senior-pdf-option). Four of the five sessions are required attendance. There are four problem sets, due daily. The first one will be released after the first class, and it will be due before the second class. The last problem set will be due before the last class. Problem set grading will be done coarsely (i.e. we will not penalize you for minor mistakes). There are no exams.
+This class is graded {{% resource_link "e7c19ccd-b456-4433-b9dc-0c9c8299f8dd" "Pass / D / Fail" %}}. Four of the five sessions are required attendance. There are four problem sets, due daily. The first one will be released after the first class, and it will be due before the second class. The last problem set will be due before the last class. Problem set grading will be done coarsely (i.e. we will not penalize you for minor mistakes). There are no exams.
 
 Calendar
 --------

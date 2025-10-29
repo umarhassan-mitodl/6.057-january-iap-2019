@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: Four homework assignments using MATLAB for 6.057 Introduction to MATLAB.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection

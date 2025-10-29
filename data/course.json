@@ -28,7 +28,6 @@
     "website": "6-057-introduction-to-matlab-january-iap-2019"
   },
   "course_title": "Introduction to MATLAB",
-  "hide_download": true,
   "course_description": "This is an accelerated introduction to MATLAB\u00ae and its popular toolboxes. Lectures are interactive, with students conducting sample MATLAB problems in real time. The course includes problem-based MATLAB assignments. Students must provide their own laptop and software. This is great preparation for classes that use MATLAB.\n",
   "department_numbers": [
     "6"
@@ -39,7 +38,6 @@
     "content": "2711e86c-4144-9fd1-31cf-90cfbf3309db",
     "website": "6-057-introduction-to-matlab-january-iap-2019"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Programming Assignments",
     "Lecture Notes"

@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: Lecture slides from 6.057 Introduction to MATLAB.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

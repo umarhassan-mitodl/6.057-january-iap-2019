@@ -4,8 +4,6 @@ description: ''
 file: /courses/6-057-introduction-to-matlab-january-iap-2019/891606e99e668959e0534941b6ef7cee_MIT6_057IAP19_lec1.pdf
 file_size: 2923295
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
